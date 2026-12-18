@@ -187,7 +187,7 @@
   };
 
   var petals=[];
-  for(var i=0;i<4;i++) petals.push(new Rose(true));
+  for(var i=0;i<3;i++) petals.push(new Rose(true));
 
   /* ---------- ring ---------- */
   var ringWrap=document.getElementById('ringWrap'),
@@ -266,7 +266,7 @@
     if(phase==='play'){
       spawnAt+=dt;
       var live=petals.filter(function(p){return !p.fly&&!p.dead;}).length;
-      if(spawnAt>0.95 && live<4){ petals.push(new Rose(false)); spawnAt=0; }
+      if(spawnAt>0.85 && live<3){ petals.push(new Rose(false)); spawnAt=0; }
     }
     for(var i=petals.length-1;i>=0;i--){
       var p=petals[i]; p.step(dt); p.draw();
