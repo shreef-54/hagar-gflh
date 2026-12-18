@@ -46,7 +46,7 @@
   #flap{stroke:var(--gold)}
   #flap{transform-box:view-box;transform-origin:150px 46px;transition:transform 1s cubic-bezier(.5,.05,.3,1)}
   #envWrap.open #flap{transform:scaleY(-1)}
-  #seal{fill:rgba(166,126,72,.7);stroke:none;transform-box:view-box;transform-origin:150px 134px}
+  #seal{fill:rgba(158,38,31,.88);stroke:none;transform-box:view-box;transform-origin:150px 134px}
   #envWrap.show:not(.open) #seal{animation:pulse 3.4s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.35);opacity:.85}}
 
@@ -166,14 +166,14 @@
     ctx.save();ctx.translate(this.x,this.y);ctx.rotate(this.r);
     ctx.globalAlpha=Math.max(0,this.a);
     var grd=ctx.createLinearGradient(0,-s,0,s);
-    grd.addColorStop(0,'#e7c0ae'); grd.addColorStop(1,'#cd9a84');
+    grd.addColorStop(0,'#cf4b40'); grd.addColorStop(0.55,'#b8302a'); grd.addColorStop(1,'#8d1f1b');
     ctx.fillStyle=grd;
     ctx.beginPath();
     ctx.moveTo(0,-s);
     ctx.bezierCurveTo(s*0.86,-s*0.52, s*0.7,s*0.6, 0,s);
     ctx.bezierCurveTo(-s*0.7,s*0.6, -s*0.86,-s*0.52, 0,-s);
     ctx.fill();
-    ctx.strokeStyle='rgba(150,104,84,.35)'; ctx.lineWidth=.6;
+    ctx.strokeStyle='rgba(92,20,17,.42)'; ctx.lineWidth=.6;
     ctx.beginPath(); ctx.moveTo(0,-s*0.9); ctx.lineTo(0,s*0.85); ctx.stroke();
     ctx.restore();
   };
